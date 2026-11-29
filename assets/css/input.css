@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "../../node_modules/preline/variants.css";
+@source "../../node_modules/preline/dist/*.js";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Jost", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #1c1b1a;
+  --color-muted: #77716b;
+  --color-cream: #f6f2ec;
+  --color-sand: #e8e0d5;
+  --color-accent: #a67c5b;
+  --color-accent-dark: #8a6244;
+}
+
+@layer base {
+  body { @apply font-sans text-muted bg-white antialiased; }
+  h1, h2, h3, h4 { @apply font-heading text-ink font-medium; }
+  button, [role="button"], summary { cursor: pointer; }
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+input[type="number"] { -moz-appearance: textfield; }
+
+/* Swiper: smooth continuous marquee */
+.js-marquee .swiper-wrapper { transition-timing-function: linear !important; }
+.js-testimonials .swiper-slide { text-align: center; }
+
+/* Hero: the next image sits lower and rises as it becomes the main one */
+.js-hero-images .swiper-slide { height: auto; margin-top: 3rem; transition: margin-top .9s ease; }
+.js-hero-images .swiper-slide-active { margin-top: 0; }
+
+/* Product gallery thumbnails */
+.js-thumbs { max-width: 26rem; }
+.js-thumbs .swiper-slide { opacity: .5; cursor: pointer; transition: opacity .3s; }
+.js-thumbs .swiper-slide-thumb-active { opacity: 1; }
+.js-thumbs .swiper-slide-thumb-active img { outline: 1px solid var(--color-ink); outline-offset: 2px; }

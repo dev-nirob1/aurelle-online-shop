@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal &ndash; Aurelle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css">
+  <link rel="stylesheet" href="../assets/css/output.css">
+</head>
+<body>
+
+  <div class="bg-ink px-4 py-2.5 text-center text-xs uppercase tracking-widest text-white">Free shipping on orders over $99</div>
+  <header class="sticky top-0 z-50 border-b border-sand bg-white">
+    <nav class="mx-auto grid max-w-7xl grid-cols-3 items-stretch px-4 sm:px-6 lg:px-8">
+      <div class="flex items-stretch">
+        <button type="button" class="hs-collapse-toggle self-center lg:hidden" data-hs-collapse="#mobile-menu" aria-label="Toggle menu">
+          <svg class="size-6 text-ink" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+        <ul class="hidden items-stretch gap-8 text-sm text-ink lg:flex">
+          <li class="group flex items-center">
+            <a href="shop.html" class="flex items-center gap-1 transition hover:text-accent group-hover:text-accent ">Shop
+              <svg class="size-3.5 transition group-hover:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+            </a>
+            <div class="invisible absolute inset-x-0 top-full border-t border-sand bg-white opacity-0 shadow-xl transition duration-200 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+              <div class="mx-auto grid max-w-7xl grid-cols-12 gap-8 px-8 py-10">
+                <div class="col-span-2"><h4 class="text-sm uppercase tracking-widest">Women</h4><ul class="mt-4 space-y-3"><li><a class="hover:text-accent" href="shop.html">Coats</a></li><li><a class="hover:text-accent" href="shop.html">Dresses</a></li><li><a class="hover:text-accent" href="shop.html">Knitwear</a></li><li><a class="hover:text-accent" href="shop.html">Tops</a></li></ul></div>
+                <div class="col-span-2"><h4 class="text-sm uppercase tracking-widest">Men</h4><ul class="mt-4 space-y-3"><li><a class="hover:text-accent" href="shop.html">Blazers</a></li><li><a class="hover:text-accent" href="shop.html">Shirts</a></li><li><a class="hover:text-accent" href="shop.html">Trousers</a></li><li><a class="hover:text-accent" href="shop.html">Overcoats</a></li></ul></div>
+                <div class="col-span-2"><h4 class="text-sm uppercase tracking-widest">Accessories</h4><ul class="mt-4 space-y-3"><li><a class="hover:text-accent" href="shop.html">Bags</a></li><li><a class="hover:text-accent" href="shop.html">Scarves</a></li><li><a class="hover:text-accent" href="shop.html">Belts</a></li><li><a class="hover:text-accent" href="shop.html">Sunglasses</a></li></ul></div>
+                <a href="shop.html" class="relative col-span-3 block overflow-hidden"><img src="https://images.unsplash.com/photo-1543270122-2b8544b8a4de?auto=format&fit=crop&crop=entropy&w=500&h=360&q=80" alt="New season" class="h-44 w-full object-cover"><span class="absolute inset-0 bg-ink/35"></span><span class="absolute bottom-4 start-4 text-xs uppercase tracking-widest text-white">New season</span></a>
+                <a href="collection.html" class="relative col-span-3 block overflow-hidden"><img src="https://images.unsplash.com/photo-1762417421173-6a9766a5b41d?auto=format&fit=crop&crop=entropy&w=500&h=360&q=80" alt="Tailoring" class="h-44 w-full object-cover"><span class="absolute inset-0 bg-ink/35"></span><span class="absolute bottom-4 start-4 text-xs uppercase tracking-widest text-white">Tailoring edit</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="flex items-center"><a href="collection.html" class="hover:text-accent ">Collections</a></li>
+          <li class="flex items-center"><a href="about.html" class="hover:text-accent ">About</a></li>
+        </ul>
+      </div>
+      <a href="../index.html" class="flex items-center justify-center py-5 text-center font-heading text-xl uppercase tracking-[0.3em] text-ink sm:text-2xl sm:tracking-[0.35em]">Aurelle</a>
+      <div class="flex items-center justify-end gap-4 text-ink sm:gap-5">
+        <ul class="me-3 hidden items-center gap-8 text-sm lg:flex">
+          <li><a href="blog.html" class="hover:text-accent text-accent">Journal</a></li>
+          <li><a href="contact.html" class="hover:text-accent ">Contact</a></li>
+        </ul>
+        <button type="button" data-hs-overlay="#search-modal" aria-label="Search" class="hover:text-accent"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        <a href="account.html" aria-label="Account" class="hidden hover:text-accent sm:block"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></a>
+        <button type="button" data-hs-overlay="#cart-drawer" aria-label="Cart" class="relative hover:text-accent"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="absolute -end-2 -top-2 flex size-4 items-center justify-center rounded-full bg-accent text-[10px] text-white">2</span>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="hs-collapse hidden w-full overflow-hidden border-t border-sand transition-all duration-300 lg:hidden">
+      <ul class="space-y-1 px-4 py-4 text-ink">
+        <li><a class="block py-2" href="shop.html">Shop</a></li><li><a class="block py-2" href="collection.html">Collections</a></li><li><a class="block py-2" href="about.html">About</a></li><li><a class="block py-2" href="blog.html">Journal</a></li><li><a class="block py-2" href="contact.html">Contact</a></li>
+        <li><a class="block py-2" href="account.html">Account</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+
+    <section class="relative isolate overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&crop=entropy&w=1800&h=500&q=80" alt="" class="absolute inset-0 -z-10 size-full object-cover">
+      <div class="absolute inset-0 -z-10 bg-ink/55"></div>
+      <div class="mx-auto max-w-7xl px-4 py-20 text-center sm:px-6 md:py-28 lg:px-8">
+        <h1 class="text-4xl text-white sm:text-5xl">The journal</h1>
+        <p class="mt-4 text-xs uppercase tracking-widest text-white/80">Home &nbsp;/&nbsp; Journal</p>
+      </div>
+    </section>
+    <section class="py-16 md:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <article class="mb-20 grid items-center gap-8 lg:grid-cols-12 lg:gap-16">
+          <a href="#" class="block overflow-hidden bg-sand lg:col-span-7"><img src="https://images.unsplash.com/photo-1543270122-2b8544b8a4de?auto=format&fit=crop&crop=entropy&w=1100&h=760&q=80" alt="Featured story" class="aspect-[3/2] w-full object-cover"></a>
+          <div class="lg:col-span-5">
+            <p class="text-xs uppercase tracking-[0.3em] text-accent">Featured &middot; 20 Nov 2026</p>
+            <h2 class="mt-4 text-3xl sm:text-4xl"><a href="#" class="hover:text-accent">The winter coat guide: what to buy and why</a></h2>
+            <p class="mt-5 leading-relaxed">From camel wool to belted trenches, here is how to choose an overcoat that works with everything you own.</p>
+            <a href="#" class="mt-8 inline-block border border-ink px-8 py-4 text-xs uppercase tracking-widest text-ink transition hover:bg-ink hover:text-white">Read story</a>
+          </div>
+        </article>
+        <div class="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="group">
+          <a href="#" class="block overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&crop=left&w=700&h=520&q=80" alt="How to build a capsule wardrobe" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+          <p class="mt-5 text-xs uppercase tracking-widest text-accent">Style &middot; 12 Nov 2026</p>
+          <h3 class="mt-2 text-2xl"><a href="#" class="hover:text-accent">How to build a capsule wardrobe</a></h3>
+          <p class="mt-3 text-sm leading-relaxed">Simple ideas and honest advice for getting more out of the clothes you already love.</p>
+        </article>
+        <article class="group">
+          <a href="#" class="block overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&crop=entropy&w=700&h=520&q=80" alt="Caring for linen the right way" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+          <p class="mt-5 text-xs uppercase tracking-widest text-accent">Care &middot; 04 Nov 2026</p>
+          <h3 class="mt-2 text-2xl"><a href="#" class="hover:text-accent">Caring for linen the right way</a></h3>
+          <p class="mt-3 text-sm leading-relaxed">Simple ideas and honest advice for getting more out of the clothes you already love.</p>
+        </article>
+        <article class="group">
+          <a href="#" class="block overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1543270122-2b8544b8a4de?auto=format&fit=crop&crop=top&w=700&h=520&q=80" alt="Neutral layers for winter" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+          <p class="mt-5 text-xs uppercase tracking-widest text-accent">Trends &middot; 28 Oct 2026</p>
+          <h3 class="mt-2 text-2xl"><a href="#" class="hover:text-accent">Neutral layers for winter</a></h3>
+          <p class="mt-3 text-sm leading-relaxed">Simple ideas and honest advice for getting more out of the clothes you already love.</p>
+        </article>
+        <article class="group">
+          <a href="#" class="block overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1759630752910-c4f9f628cf88?auto=format&fit=crop&crop=entropy&w=700&h=520&q=80" alt="A day at our partner mill" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+          <p class="mt-5 text-xs uppercase tracking-widest text-accent">Behind the scenes &middot; 19 Oct 2026</p>
+          <h3 class="mt-2 text-2xl"><a href="#" class="hover:text-accent">A day at our partner mill</a></h3>
+          <p class="mt-3 text-sm leading-relaxed">Simple ideas and honest advice for getting more out of the clothes you already love.</p>
+        </article>
+        <article class="group">
+          <a href="#" class="block overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1762417421173-6a9766a5b41d?auto=format&fit=crop&crop=entropy&w=700&h=520&q=80" alt="Tailoring that feels relaxed" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+          <p class="mt-5 text-xs uppercase tracking-widest text-accent">Style &middot; 10 Oct 2026</p>
+          <h3 class="mt-2 text-2xl"><a href="#" class="hover:text-accent">Tailoring that feels relaxed</a></h3>
+          <p class="mt-3 text-sm leading-relaxed">Simple ideas and honest advice for getting more out of the clothes you already love.</p>
+        </article>
+        <article class="group">
+          <a href="#" class="block overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1724709972210-4beb408de580?auto=format&fit=crop&crop=entropy&w=700&h=520&q=80" alt="Finding your perfect fit" loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105"></a>
+          <p class="mt-5 text-xs uppercase tracking-widest text-accent">Guide &middot; 02 Oct 2026</p>
+          <h3 class="mt-2 text-2xl"><a href="#" class="hover:text-accent">Finding your perfect fit</a></h3>
+          <p class="mt-3 text-sm leading-relaxed">Simple ideas and honest advice for getting more out of the clothes you already love.</p>
+        </article></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="bg-cream">
+    <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-4">
+          <a href="../index.html" class="font-heading text-2xl uppercase tracking-[0.35em] text-ink">Aurelle</a>
+          <p class="mt-5 max-w-xs text-sm leading-relaxed">Timeless clothing in natural fabrics, designed in Dhaka and made to last.</p>
+          <div class="mt-6 flex max-w-sm">
+            <input type="email" placeholder="Your email address" class="w-full border border-sand bg-white px-4 py-3.5 text-sm text-ink placeholder:text-muted focus:border-ink focus:outline-none">
+            <button type="button" class="bg-ink px-6 text-xs uppercase tracking-widest text-white transition hover:bg-accent">Subscribe</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8 lg:pl-16">
+          <div><h4 class="text-sm uppercase tracking-widest">Shop</h4><ul class="mt-5 space-y-3 text-sm"><li><a href="shop.html" class="hover:text-accent">Women</a></li><li><a href="shop.html" class="hover:text-accent">Men</a></li><li><a href="shop.html" class="hover:text-accent">Accessories</a></li><li><a href="collection.html" class="hover:text-accent">Collections</a></li></ul></div>
+          <div><h4 class="text-sm uppercase tracking-widest">Help</h4><ul class="mt-5 space-y-3 text-sm"><li><a href="faq.html" class="hover:text-accent">FAQs</a></li><li><a href="cart.html" class="hover:text-accent">Cart</a></li><li><a href="checkout.html" class="hover:text-accent">Checkout</a></li><li><a href="account.html" class="hover:text-accent">My account</a></li></ul></div>
+          <div><h4 class="text-sm uppercase tracking-widest">Company</h4><ul class="mt-5 space-y-3 text-sm"><li><a href="about.html" class="hover:text-accent">About</a></li><li><a href="blog.html" class="hover:text-accent">Journal</a></li><li><a href="contact.html" class="hover:text-accent">Contact</a></li><li><a href="https://www.instagram.com/" class="hover:text-accent">Instagram</a></li></ul></div>
+        </div>
+      </div>
+      <div class="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-sand pt-8 text-sm">
+        <p>&copy; 2026 Aurelle. All rights reserved.</p>
+        <p><a href="#" class="hover:text-accent">Privacy policy</a> &nbsp;|&nbsp; <a href="#" class="hover:text-accent">Terms of service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="search-modal" class="hs-overlay hs-overlay-open:opacity-100 hidden fixed inset-0 z-[80] size-full overflow-y-auto bg-white opacity-0 transition-opacity duration-300" role="dialog" tabindex="-1">
+    <div class="mx-auto flex min-h-full max-w-5xl flex-col px-4 py-6 sm:px-6">
+      <div class="flex items-center justify-between">
+        <a href="../index.html" class="font-heading text-xl uppercase tracking-[0.3em] text-ink">Aurelle</a>
+        <button type="button" data-hs-overlay="#search-modal" aria-label="Close search" class="flex size-11 items-center justify-center border border-sand text-ink transition hover:bg-ink hover:text-white"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="mt-14 sm:mt-24">
+        <label for="site-search" class="text-xs uppercase tracking-[0.3em] text-accent">Search</label>
+        <div class="mt-4 flex items-center gap-4 border-b-2 border-ink pb-4">
+          <svg class="size-7 shrink-0 text-ink" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="site-search" type="text" placeholder="Search for coats, shirts, dresses" class="w-full bg-transparent font-heading text-2xl text-ink placeholder:text-muted/60 focus:outline-none sm:text-4xl">
+        </div>
+        <div class="mt-8 flex flex-wrap items-center gap-3 text-sm">
+          <span class="me-2 text-xs uppercase tracking-widest">Popular</span>
+          <a href="shop.html" class="border border-sand px-4 py-2 text-ink transition hover:bg-ink hover:text-white">Linen shirts</a>
+          <a href="shop.html" class="border border-sand px-4 py-2 text-ink transition hover:bg-ink hover:text-white">Wool coats</a>
+          <a href="shop.html" class="border border-sand px-4 py-2 text-ink transition hover:bg-ink hover:text-white">Trench</a>
+          <a href="shop.html" class="border border-sand px-4 py-2 text-ink transition hover:bg-ink hover:text-white">Knitwear</a>
+        </div>
+      </div>
+      <div class="mt-16 pb-10">
+        <h3 class="mb-6 text-xl">Trending now</h3>
+        <div class="grid grid-cols-2 gap-4 md:grid-cols-4"><a href="product.html" class="group block"><div class="overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&crop=entropy&w=400&h=520&q=80" alt="Linen overshirt" loading="lazy" class="aspect-[3/4] w-full object-cover transition duration-500 group-hover:scale-105"></div><p class="mt-3 font-heading text-ink group-hover:text-accent">Linen overshirt</p><p class="text-sm">$129</p></a><a href="product.html" class="group block"><div class="overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1543270122-2b8544b8a4de?auto=format&fit=crop&crop=entropy&w=400&h=520&q=80" alt="Wool blend coat" loading="lazy" class="aspect-[3/4] w-full object-cover transition duration-500 group-hover:scale-105"></div><p class="mt-3 font-heading text-ink group-hover:text-accent">Wool blend coat</p><p class="text-sm">$289</p></a><a href="product.html" class="group block"><div class="overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1724709972210-4beb408de580?auto=format&fit=crop&crop=top&w=400&h=520&q=80" alt="Silk drape top" loading="lazy" class="aspect-[3/4] w-full object-cover transition duration-500 group-hover:scale-105"></div><p class="mt-3 font-heading text-ink group-hover:text-accent">Silk drape top</p><p class="text-sm">$99</p></a><a href="product.html" class="group block"><div class="overflow-hidden bg-sand"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&crop=left&w=400&h=520&q=80" alt="Cotton knit sweater" loading="lazy" class="aspect-[3/4] w-full object-cover transition duration-500 group-hover:scale-105"></div><p class="mt-3 font-heading text-ink group-hover:text-accent">Cotton knit sweater</p><p class="text-sm">$119</p></a></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cart-drawer" class="hs-overlay hs-overlay-open:translate-x-0 hidden fixed end-0 top-0 z-[80] h-full w-full max-w-md translate-x-full transform bg-white transition-all duration-300" role="dialog" tabindex="-1">
+    <div class="flex h-full flex-col">
+      <div class="flex items-center justify-between border-b border-sand p-6">
+        <h3 class="text-xl">Your cart (2)</h3>
+        <button type="button" data-hs-overlay="#cart-drawer" class="text-xs uppercase tracking-widest text-ink hover:text-accent">Close</button>
+      </div>
+      <ul class="flex-1 space-y-6 overflow-y-auto p-6">
+        <li class="flex gap-4"><img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&crop=entropy&w=200&h=260&q=80" alt="Linen overshirt" class="h-24 w-20 bg-sand object-cover">
+          <div class="flex-1"><p class="font-heading text-ink">Linen overshirt</p><p class="mt-1 text-sm">Qty 1 &middot; M</p><p class="mt-2 text-ink">$129</p></div>
+          <button type="button" class="self-start text-xs uppercase tracking-widest hover:text-ink">Remove</button></li>
+        <li class="flex gap-4"><img src="https://images.unsplash.com/photo-1724709972210-4beb408de580?auto=format&fit=crop&crop=top&w=200&h=260&q=80" alt="Silk drape top" class="h-24 w-20 bg-sand object-cover">
+          <div class="flex-1"><p class="font-heading text-ink">Silk drape top</p><p class="mt-1 text-sm">Qty 2 &middot; M</p><p class="mt-2 text-ink">$198</p></div>
+          <button type="button" class="self-start text-xs uppercase tracking-widest hover:text-ink">Remove</button></li>
+      </ul>
+      <div class="border-t border-sand p-6">
+        <p class="mb-5 flex justify-between text-ink"><span>Subtotal</span><span>$327</span></p>
+        <a href="cart.html" class="block border border-ink py-4 text-center text-xs uppercase tracking-widest text-ink transition hover:bg-ink hover:text-white">View cart</a>
+        <a href="checkout.html" class="mt-3 block bg-ink py-4 text-center text-xs uppercase tracking-widest text-white transition hover:bg-accent">Checkout</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js"></script>
+  <script src="../node_modules/preline/dist/preline.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
